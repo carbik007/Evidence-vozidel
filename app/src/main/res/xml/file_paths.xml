@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="vin_images" path="vin_images/" />
+    <cache-path name="vehicle_camera" path="vehicle_camera/" />
+    <files-path name="vehicle_photos" path="vehicle_photos/" />
+    <files-path name="backup_restore" path="backup_restore/" />
+</paths>
